@@ -39,11 +39,11 @@ A private, local, agentic voice assistant — say her name and she listens, thin
 `Python` `Pipecat` `Ollama` `FastMCP` `Three.js`
 [📄 Case file](https://givemeboga.github.io/Portfolio/ada.html) · [💻 Repo](https://github.com/Givemeboga/A.D.A)
 
-### 🏥 MedLink — team of 6 · V1.0.0
-A secure health portal for patients, practitioners and administrative staff across three clinics (Spring Boot + Keycloak API, React dashboard). On a team of 6, I built the authentication & authorization layer: a backend-for-frontend session model (no tokens in the browser), an ownership guard, an append-only audit trail, an access-matrix test that fails the build on any unguarded route, and a privilege-escalation fix found via the threat model (staff held Keycloak admin rights) — behind a DevSecOps pipeline (CodeQL, OWASP Dependency-Check, gitleaks, Trivy, ZAP) and 244 automated tests.
+### 🏥 MedLink — team of 6 · v1.3.0 · live in production
+A secure health portal for patients, practitioners and administrative staff across three clinics, **live at [med-l.ink](https://med-l.ink)**. On a team of 6, I built the authentication & authorization layer: a backend-for-frontend session model (no tokens in the browser), an ownership guard, an append-only audit trail, an access-matrix test that fails the build on any unguarded route, and a privilege-escalation fix found via the threat model (staff held Keycloak admin rights) — plus the production observability stack (Prometheus / Grafana / Alertmanager). Behind a DevSecOps pipeline (CodeQL, OWASP Dependency-Check, gitleaks, Trivy, ZAP) with signed, attested, immutable-digest deploys.
 
-`Java` `Spring Boot` `Keycloak` `PostgreSQL` `Docker` `GitHub Actions`
-[📄 Case file](https://givemeboga.github.io/Portfolio/medlink.html) · [💻 API](https://github.com/assali-mohamed-ali/api-MedLink) · [🖥️ Dashboard](https://github.com/assali-mohamed-ali/medlink-dashboard)
+`Java` `Spring Boot` `Keycloak` `PostgreSQL` `Docker` `AWS EC2` `Prometheus · Grafana` `GitHub Actions`
+[🌐 Live](https://med-l.ink) · [📄 Case file](https://givemeboga.github.io/Portfolio/medlink.html) · [💻 API](https://github.com/assali-mohamed-ali/api-MedLink) · [🖥️ Dashboard](https://github.com/assali-mohamed-ali/medlink-dashboard)
 
 ### 🏢 mini-dc-lab — RAM+ Data Center · 50/50 tests
 A complete data center emulated with containers on one laptop (WSL2 + Docker + Containerlab, no GNS3 VM). 36 containers across 3 buildings: dual ISPs with FRR edge routers, redundant Arista cEOS cores (VRRP, LACP, MSTP, OSPF), an nftables firewall pair with Suricata IDS, a TrueNAS iSCSI SAN, MariaDB HA and a Zabbix NOC — every failover path measured (ISP ≈0.2 s, DB ≈0.6 s) and 50/50 automated checks passing.

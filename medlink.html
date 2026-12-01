@@ -56,17 +56,19 @@ html{scroll-behavior:smooth}
   <!-- HERO -->
   <div style="padding:80px 0 56px;display:flex;flex-direction:column;gap:20px">
     <div style="font-size:13px;color:oklch(0.84 0.18 150)">// cat case-file.md</div>
-    <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap">
-      <div style="width:64px;height:64px;border-radius:14px;background:#0e1411;border:1px solid #24312a;display:flex;align-items:center;justify-content:center;flex:none;font-size:32px;box-shadow:0 4px 18px rgba(0,0,0,0.35)">🏥</div>
-      <h1 class="case-title" style="margin:0;font-family:'IBM Plex Sans',sans-serif;font-size:56px;font-weight:700;color:#eef3ef;letter-spacing:-0.02em">MedLink</h1>
+    <figure style="margin:0;border:1px solid #1c2420;border-radius:10px;overflow:hidden;display:block;line-height:0;box-shadow:0 10px 36px rgba(0,0,0,0.45)">
+      <img src="assets/medlink/banner.svg" alt="MedLink API — health portal across three clinics, Spring Boot BFF" style="width:100%;height:auto;display:block">
+    </figure>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:4px">
       <div style="font-size:11px;color:#9db3a7;border:1px solid #24312a;padding:5px 11px;border-radius:3px;font-weight:600;white-space:nowrap">HEALTH PORTAL · TEAM OF 6</div>
     </div>
-    <div style="font-size:15px;color:#8fa197;line-height:1.7;max-width:760px">A secure health portal that takes a three-clinic network (Sousse, Sfax &amp; Tunis — ~40 practitioners, 15,000 patients) off a phone-only system: patients book appointments and read results online, practitioners get a unified multi-site agenda, and staff run the back-office — on a Spring Boot API behind Keycloak identity, with a React dashboard. I designed and built its authentication &amp; authorization layer.</div>
+    <div style="font-size:15px;color:#8fa197;line-height:1.7;max-width:760px">A secure health portal that takes a three-clinic network (Sousse, Sfax &amp; Tunis — ~40 practitioners, 15,000 patients) off a phone-only system: patients book appointments and read results online, practitioners get a unified multi-site agenda, and staff run the back-office — on a Spring Boot API behind Keycloak identity, with a React dashboard — now running in production at med-l.ink. I designed and built its authentication &amp; authorization layer.</div>
     <div style="display:flex;gap:32px;font-size:12px;color:#5c6b63;flex-wrap:wrap;margin-top:4px">
       <div><span style="color:#7c8a82">role:</span> auth &amp; security backend</div>
-      <div><span style="color:#7c8a82">team:</span> 6 · 45 commits · 11 PRs</div>
+      <div><span style="color:#7c8a82">team:</span> 6 · 69 commits · 15 PRs</div>
       <div><span style="color:#7c8a82">context:</span> ESPRIM · Cyber Security labs</div>
-      <div><span style="color:#7c8a82">status:</span> V1.0.0</div>
+      <div><span style="color:#7c8a82">status:</span> v1.3.0 · in production</div>
+      <a href="https://med-l.ink" target="_blank" style="color:oklch(0.84 0.18 150);text-decoration:none">med-l.ink ↗</a>
       <a href="https://github.com/assali-mohamed-ali/api-MedLink" target="_blank" style="color:oklch(0.84 0.18 150);text-decoration:none">api-MedLink ↗</a>
       <a href="https://github.com/assali-mohamed-ali/medlink-dashboard" target="_blank" style="color:oklch(0.84 0.18 150);text-decoration:none">medlink-dashboard ↗</a>
     </div>
@@ -74,7 +76,7 @@ html{scroll-behavior:smooth}
       <div style="flex:1;border:1px solid #1c2420;border-radius:4px;padding:18px 22px;background:#0e1411"><div style="font-family:'IBM Plex Sans',sans-serif;font-size:26px;font-weight:700;color:#eef3ef">3</div><div style="font-size:11px;color:#5c6b63;margin-top:4px">roles · patient · practitioner · staff</div></div>
       <div style="flex:1;border:1px solid #1c2420;border-radius:4px;padding:18px 22px;background:#0e1411"><div style="font-family:'IBM Plex Sans',sans-serif;font-size:26px;font-weight:700;color:#eef3ef">0</div><div style="font-size:11px;color:#5c6b63;margin-top:4px">tokens in the browser</div></div>
       <div style="flex:1;border:1px solid #1c2420;border-radius:4px;padding:18px 22px;background:#0e1411"><div style="font-family:'IBM Plex Sans',sans-serif;font-size:26px;font-weight:700;color:#eef3ef">5</div><div style="font-size:11px;color:#5c6b63;margin-top:4px">security scanners in CI</div></div>
-      <div style="flex:1;border:1px solid #1c2420;border-radius:4px;padding:18px 22px;background:#0e1411"><div style="font-family:'IBM Plex Sans',sans-serif;font-size:26px;font-weight:700;color:#eef3ef">244</div><div style="font-size:11px;color:#5c6b63;margin-top:4px">automated tests · mostly functional</div></div>
+      <div style="flex:1;border:1px solid #1c2420;border-radius:4px;padding:18px 22px;background:#0e1411"><div style="font-family:'IBM Plex Sans',sans-serif;font-size:26px;font-weight:700;color:oklch(0.84 0.18 150)">LIVE</div><div style="font-size:11px;color:#5c6b63;margin-top:4px">in production · med-l.ink</div></div>
     </div>
   </div>
 
@@ -97,11 +99,16 @@ html{scroll-behavior:smooth}
       <div class="exp-row" style="display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid #1c2420"><div style="font-size:12.5px;color:#eef3ef;font-weight:600">Session lifecycle</div><div style="font-size:12.5px;color:#8fa197;line-height:1.6">Login through the API (password grant, server to server), logout that ends both our session and Keycloak's, 15-minute idle expiry; a session also ends as soon as Keycloak refuses to renew its token (account disabled, signed out). Every refusal is the API's own JSON error, never a redirect.</div></div>
       <div class="exp-row" style="display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid #1c2420"><div style="font-size:12.5px;color:#eef3ef;font-weight:600">Ownership guard</div><div style="font-size:12.5px;color:#8fa197;line-height:1.6">A user can read only their own record; staff can read any. Everyone else gets a 403 — the same answer whether the id exists or not.</div></div>
       <div class="exp-row" style="display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid #1c2420"><div style="font-size:12.5px;color:#eef3ef;font-weight:600">Append-only audit trail</div><div style="font-size:12.5px;color:#8fa197;line-height:1.6">Every refused access is written to an append-only table (DB triggers), with the caller, the IP and a redacted path — personal data in the URL never reaches the log.</div></div>
-      <div class="exp-row" style="display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid #1c2420"><div style="font-size:12.5px;color:#eef3ef;font-weight:600">Access-matrix build gate</div><div style="font-size:12.5px;color:#8fa197;line-height:1.6">One test file holds a role × route matrix: every <span style="color:#eef3ef">/api</span> route × 4 callers (anonymous, patient, practitioner, staff). The route list is read from Spring itself, so a new endpoint without an access rule fails the build. An allowed cell must also not answer a server error or a redirect.</div></div>
-      <div class="exp-row" style="display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid #1c2420"><div style="font-size:12.5px;color:#eef3ef;font-weight:600">Architecture &amp; threat model</div><div style="font-size:12.5px;color:#8fa197;line-height:1.6">Wrote the architecture and threat-model docs and the decision record for the password-grant BFF — trust boundaries and controls mapped to code and tests.</div></div>
+      <div class="exp-row" style="display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid #1c2420"><div style="font-size:12.5px;color:#eef3ef;font-weight:600">Access-matrix build gate</div><div style="font-size:12.5px;color:#8fa197;line-height:1.6">One test file holds a role × route matrix — 44 rules, one per <span style="color:#eef3ef">/api</span> route × 4 callers (anonymous, patient, practitioner, staff). The route list is read from Spring itself, so a new endpoint without an access rule fails the build. An allowed cell must also not answer a server error or a redirect.</div></div>
+      <div class="exp-row" style="display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid #1c2420"><div style="font-size:12.5px;color:#eef3ef;font-weight:600">Architecture &amp; threat model</div><div style="font-size:12.5px;color:#8fa197;line-height:1.6">Wrote the architecture docs and the decision record for the password-grant BFF, and maintained the threat model — 29 threats across the six STRIDE families, each tied to its control, code and tests.</div></div>
       <div class="exp-row" style="display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid #1c2420"><div style="font-size:12.5px;color:#eef3ef;font-weight:600">Privilege escalation found &amp; fixed</div><div style="font-size:12.5px;color:#8fa197;line-height:1.6">While writing the threat model I found the staff role carried Keycloak admin rights — with only their own password a staff member could create accounts and read every user straight from Keycloak's admin API, bypassing the API's rules and audit trail. Proved it with a test (201 → 403 after the fix), removed the rights; only the API's service account keeps them.</div></div>
-      <div class="exp-row" style="display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0"><div style="font-size:12.5px;color:#eef3ef;font-weight:600">Metrics off the public port <span style="color:#5c6b63;font-weight:400">(in review)</span></div><div style="font-size:12.5px;color:#8fa197;line-height:1.6">In production, Spring Boot Actuator (metrics, health) moves to a private management port that is never published; Prometheus scrapes it over the Docker network, and the public port keeps only <span style="color:#9db3a7">/livez</span> and <span style="color:#9db3a7">/readyz</span> (<span style="color:#9db3a7">{"status":"UP"}</span> only).</div></div>
+      <div class="exp-row" style="display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid #1c2420"><div style="font-size:12.5px;color:#eef3ef;font-weight:600">Metrics off the public port</div><div style="font-size:12.5px;color:#8fa197;line-height:1.6">In production, Spring Boot Actuator (metrics, health) runs on a private management port that is never published; Prometheus scrapes it over the Docker network. The public port exposes only <span style="color:#9db3a7">/livez</span> (the process is up) and <span style="color:#9db3a7">/readyz</span> (up only when the database is reachable too).</div></div>
+      <div class="exp-row" style="display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0"><div style="font-size:12.5px;color:#eef3ef;font-weight:600">Observability stack</div><div style="font-size:12.5px;color:#8fa197;line-height:1.6">A resource-bounded monitoring stack (PR #165): a hardened node_exporter and Grafana dashboards for the JVM, the connection pool and the hosts. Prometheus evaluates six alert rules — API down, 5xx rate, p95 latency, JVM heap, host unreachable, disk full — and Alertmanager emails them. Grafana binds to <span style="color:#9db3a7">127.0.0.1</span> only, reached over an SSH tunnel, with no anonymous access.</div></div>
     </div>
+    <figure style="margin:0;border:1px solid #1c2420;border-radius:8px;overflow:hidden;background:#0e1411" style-hover="border-color:#2c3a32">
+      <img src="assets/medlink/diagrams/grafana.png" alt="Grafana dashboard — API availability, request rate, HTTP 5xx, p95 latency, JVM heap, Hikari pool and host metrics" loading="lazy" style="width:100%;height:auto;display:block;border-bottom:1px solid #1c2420">
+      <figcaption style="font-size:12px;color:#8fa197;line-height:1.6;padding:13px 16px"><span style="color:#eef3ef;font-weight:600">Grafana · the monitoring I shipped (PR #165)</span> — API availability, request rate, HTTP 5xx, p95 latency, JVM heap, the Hikari connection pool and host CPU / disk, fed by Prometheus and node_exporter.</figcaption>
+    </figure>
   </div>
 
   <!-- AUTH / BFF -->
@@ -117,9 +124,38 @@ html{scroll-behavior:smooth}
     </div>
   </div>
 
+  <!-- SCREENS -->
+  <div style="padding:56px 0;border-top:1px solid #1c2420;display:flex;flex-direction:column;gap:24px">
+    <div style="font-size:13px;color:oklch(0.84 0.18 150)">// screens --the-product</div>
+    <div style="font-size:13px;color:#8fa197;line-height:1.8;max-width:760px">The portal my auth layer sits behind — the sign-in the API drives, and the three role spaces it guards. Front end by the team; sign-in and session run on the API I built.</div>
+    <div class="grid-2" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start">
+      <figure style="margin:0;border:1px solid #1c2420;border-radius:8px;overflow:hidden;background:#0e1411" style-hover="border-color:#2c3a32">
+        <img src="assets/medlink/screens/connexion.webp" alt="MedLink sign-in screen" loading="lazy" style="width:100%;height:auto;display:block;border-bottom:1px solid #1c2420">
+        <figcaption style="font-size:12px;color:#8fa197;line-height:1.6;padding:13px 16px"><span style="color:#eef3ef;font-weight:600">Sign-in</span> — email + password, with a 6-digit code for staff and practitioners. Runs on the auth API I built.</figcaption>
+      </figure>
+      <figure style="margin:0;border:1px solid #1c2420;border-radius:8px;overflow:hidden;background:#0e1411" style-hover="border-color:#2c3a32">
+        <img src="assets/medlink/screens/patient-creneaux.webp" alt="MedLink patient booking screen" loading="lazy" style="width:100%;height:auto;display:block;border-bottom:1px solid #1c2420">
+        <figcaption style="font-size:12px;color:#8fa197;line-height:1.6;padding:13px 16px"><span style="color:#eef3ef;font-weight:600">Patient</span> — find and book a free slot across the three clinics, no phone call.</figcaption>
+      </figure>
+      <figure style="margin:0;border:1px solid #1c2420;border-radius:8px;overflow:hidden;background:#0e1411" style-hover="border-color:#2c3a32">
+        <img src="assets/medlink/screens/praticien-agenda.webp" alt="MedLink practitioner multi-clinic agenda" loading="lazy" style="width:100%;height:auto;display:block;border-bottom:1px solid #1c2420">
+        <figcaption style="font-size:12px;color:#8fa197;line-height:1.6;padding:13px 16px"><span style="color:#eef3ef;font-weight:600">Practitioner</span> — one weekly agenda over every site on the network.</figcaption>
+      </figure>
+      <figure style="margin:0;border:1px solid #1c2420;border-radius:8px;overflow:hidden;background:#0e1411" style-hover="border-color:#2c3a32">
+        <img src="assets/medlink/screens/admin-statistiques.webp" alt="MedLink back-office statistics screen" loading="lazy" style="width:100%;height:auto;display:block;border-bottom:1px solid #1c2420">
+        <figcaption style="font-size:12px;color:#8fa197;line-height:1.6;padding:13px 16px"><span style="color:#eef3ef;font-weight:600">Back-office</span> — anonymized activity stats, read on screen or exported to CSV.</figcaption>
+      </figure>
+    </div>
+  </div>
+
   <!-- SECURITY -->
   <div style="padding:56px 0;border-top:1px solid #1c2420;display:flex;flex-direction:column;gap:24px">
     <div style="font-size:13px;color:oklch(0.84 0.18 150)">// security --by-design</div>
+    <div style="font-size:13px;color:#8fa197;line-height:1.8;max-width:760px">Access is granted by groups in Keycloak, then checked four times in order on every API call — the model I built.</div>
+    <figure style="margin:0;border:1px solid #1c2420;border-radius:8px;overflow:hidden;background:#0e1411" style-hover="border-color:#2c3a32">
+      <img src="assets/medlink/diagrams/access-model.png" alt="Access model — Keycloak groups map to roles, then the API enforces four checks in order: session (deny by default), @PreAuthorize role, OwnershipGuard, access-matrix test" loading="lazy" style="width:100%;height:auto;display:block;border-bottom:1px solid #1c2420">
+      <figcaption style="font-size:12px;color:#8fa197;line-height:1.6;padding:13px 16px"><span style="color:#eef3ef;font-weight:600">Groups → roles → four checks in order</span> — session (deny by default), <span style="color:#9db3a7">@PreAuthorize</span> role, OwnershipGuard, then the per-route access-matrix test.</figcaption>
+    </figure>
     <div class="grid-2" style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
       <div style="border:1px solid #1c2420;border-radius:4px;padding:20px;background:#0e1411"><div style="font-size:13px;color:#eef3ef;font-weight:600;margin-bottom:6px">Deny by default</div><div style="font-size:12px;color:#8fa197;line-height:1.6">Routes are closed unless a role rule opens them — <span style="color:#9db3a7">@PreAuthorize</span> + an ownership guard for own-data access.</div></div>
       <div style="border:1px solid #1c2420;border-radius:4px;padding:20px;background:#0e1411"><div style="font-size:13px;color:#eef3ef;font-weight:600;margin-bottom:6px">No account enumeration</div><div style="font-size:12px;color:#8fa197;line-height:1.6">Register, login and resend answer the same for any email; a locked account answers like a wrong password.</div></div>
@@ -132,6 +168,10 @@ html{scroll-behavior:smooth}
   <div style="padding:56px 0;border-top:1px solid #1c2420;display:flex;flex-direction:column;gap:24px">
     <div style="font-size:13px;color:oklch(0.84 0.18 150)">// pipeline --devsecops</div>
     <div style="font-size:13px;color:#8fa197;line-height:1.8;max-width:760px">Security is enforced on every push, not just reviewed. The team's pipeline gates each pull request before it can reach <span style="color:#9db3a7">master</span>.</div>
+    <figure style="margin:0;border:1px solid #1c2420;border-radius:8px;overflow:hidden;background:#0e1411" style-hover="border-color:#2c3a32">
+      <img src="assets/medlink/diagrams/devsecops-pipeline.png" alt="DevSecOps lifecycle — Plan, Code, Build and test, Scan, Review and release, Operate, with findings feeding the next plan" loading="lazy" style="width:100%;height:auto;display:block;border-bottom:1px solid #1c2420">
+      <figcaption style="font-size:12px;color:#8fa197;line-height:1.6;padding:13px 16px"><span style="color:#eef3ef;font-weight:600">Plan → Code → Build → Scan → Review → Operate</span> — findings feed the next plan. The gates below run on every pull request before a merge to <span style="color:#9db3a7">master</span>.</figcaption>
+    </figure>
     <div style="display:flex;flex-wrap:wrap;gap:8px">
       <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">CodeQL · SAST</span>
       <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">OWASP Dependency-Check · SCA</span>
@@ -140,7 +180,7 @@ html{scroll-behavior:smooth}
       <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">OWASP ZAP · DAST</span>
       <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">build + functional tests</span>
     </div>
-    <div style="font-size:12px;color:#5c6b63;line-height:1.7">Deploys are env-gated: one image per run, promoted by immutable digest through integration → staging → production over SSH, with a health check.</div>
+    <div style="font-size:12px;color:#5c6b63;line-height:1.7">Deploys are env-gated and automated (Release Please): each image is built once, scanned, signed with an SBOM + provenance attestation, then promoted by immutable digest from staging to production over SSH, across four AWS EC2 instances (staging, prod API, prod front, Vault) — secrets pulled from Vault via GitHub OIDC, a public-internet smoke test at the end. Live at <span style="color:#9db3a7">med-l.ink</span>.</div>
   </div>
 
   <!-- PROCESS -->
@@ -170,10 +210,12 @@ html{scroll-behavior:smooth}
         </div>
       </div>
       <div style="display:flex;flex-direction:column;gap:12px">
-        <div style="font-size:11px;color:#5c6b63;letter-spacing:0.1em">IDENTITY &amp; DATA</div>
+        <div style="font-size:11px;color:#5c6b63;letter-spacing:0.1em">IDENTITY, DATA &amp; STORAGE</div>
         <div style="display:flex;flex-wrap:wrap;gap:8px">
-          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Keycloak 26</span>
-          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">PostgreSQL</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Keycloak 26.8</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">PostgreSQL 18</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">MinIO</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Vault</span>
         </div>
       </div>
       <div style="display:flex;flex-direction:column;gap:12px">
@@ -185,12 +227,15 @@ html{scroll-behavior:smooth}
         </div>
       </div>
       <div style="display:flex;flex-direction:column;gap:12px">
-        <div style="font-size:11px;color:#5c6b63;letter-spacing:0.1em">FRONTEND &amp; OPS</div>
+        <div style="font-size:11px;color:#5c6b63;letter-spacing:0.1em">OPS &amp; OBSERVABILITY</div>
         <div style="display:flex;flex-wrap:wrap;gap:8px">
-          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">React · Vite</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">AWS EC2</span>
           <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Docker Compose</span>
           <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Terraform</span>
           <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">GitHub Actions</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Prometheus · Grafana</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Alertmanager</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">React · Vite</span>
         </div>
       </div>
       <div style="display:flex;flex-direction:column;gap:12px">
