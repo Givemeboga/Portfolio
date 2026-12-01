@@ -94,8 +94,9 @@ html{scroll-behavior:smooth}
 
   <!-- PROJECTS -->
   <div id="projects" style="padding:56px 0;border-top:1px solid #1c2420;display:flex;flex-direction:column;gap:20px;scroll-margin-top:80px">
-    <div data-reveal="0" style="font-size:13px;color:var(--ac, oklch(0.84 0.18 150))">// projects --featured</div>
-    <div class="grid-2" style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+    <div data-reveal="0" style="font-size:13px;color:var(--ac, oklch(0.84 0.18 150))">// projects --by-discipline</div>
+
+    <div data-reveal="1" style="font-size:11px;color:#5c6b63;letter-spacing:0.1em">🏆 FLAGSHIP · AWARD-WINNING</div>
       <a href="bioscan.html" data-reveal="1" style="text-decoration:none;border:1px solid #1c2420;border-radius:4px;padding:30px;display:flex;flex-direction:column;gap:14px;background:#0e1411;cursor:pointer;transition:transform 0.3s cubic-bezier(.2,.7,.3,1), box-shadow 0.3s ease, border-color 0.3s, background 0.3s" style-hover="border-color:var(--ac, oklch(0.84 0.18 150));background:#101713;transform:translateY(-5px);box-shadow:0 18px 44px rgba(0,0,0,0.45)">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
           <div style="display:flex;align-items:center;gap:12px">
@@ -110,7 +111,10 @@ html{scroll-behavior:smooth}
           <div style="font-size:12px;color:var(--ac, oklch(0.84 0.18 150))">cat case-file →</div>
         </div>
       </a>
-      <a href="fortify.html" data-reveal="2" style="text-decoration:none;border:1px solid #1c2420;border-radius:4px;padding:30px;display:flex;flex-direction:column;gap:14px;background:#0e1411;cursor:pointer;transition:transform 0.3s cubic-bezier(.2,.7,.3,1), box-shadow 0.3s ease, border-color 0.3s, background 0.3s" style-hover="border-color:var(--ac, oklch(0.84 0.18 150));background:#101713;transform:translateY(-5px);box-shadow:0 18px 44px rgba(0,0,0,0.45)">
+
+    <div data-reveal="0" style="font-size:11px;color:#5c6b63;letter-spacing:0.1em;margin-top:14px">OFFENSIVE &amp; APPSEC</div>
+    <div class="grid-2" style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+      <a href="fortify.html" data-reveal="1" style="text-decoration:none;border:1px solid #1c2420;border-radius:4px;padding:30px;display:flex;flex-direction:column;gap:14px;background:#0e1411;cursor:pointer;transition:transform 0.3s cubic-bezier(.2,.7,.3,1), box-shadow 0.3s ease, border-color 0.3s, background 0.3s" style-hover="border-color:var(--ac, oklch(0.84 0.18 150));background:#101713;transform:translateY(-5px);box-shadow:0 18px 44px rgba(0,0,0,0.45)">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
           <div style="display:flex;align-items:center;gap:12px">
             <img src="assets/FortifyLogoCircle.png" alt="Fortify logo" style="width:36px;height:36px;border-radius:50%">
@@ -124,49 +128,7 @@ html{scroll-behavior:smooth}
           <div style="font-size:12px;color:var(--ac, oklch(0.84 0.18 150))">cat case-file →</div>
         </div>
       </a>
-      <a href="baitway.html" data-reveal="3" style="text-decoration:none;border:1px solid #1c2420;border-radius:4px;padding:30px;display:flex;flex-direction:column;gap:14px;background:#0e1411;cursor:pointer;transition:transform 0.3s cubic-bezier(.2,.7,.3,1), box-shadow 0.3s ease, border-color 0.3s, background 0.3s" style-hover="border-color:var(--ac, oklch(0.84 0.18 150));background:#101713;transform:translateY(-5px);box-shadow:0 18px 44px rgba(0,0,0,0.45)">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
-          <div style="display:flex;align-items:center;gap:12px">
-            <div style="width:36px;height:36px;border-radius:8px;background:#0b0f0d;border:1px solid #24312a;display:flex;align-items:center;justify-content:center;flex:none"><svg viewBox="0 0 64 64" width="24" height="24" role="img" aria-label="BaitWay logo"><g transform="translate(-2,-1)"><path d="M34 27 V34 A8 8 0 0 1 18 34 V52" fill="none" stroke="#F5F7FA" stroke-width="6.5" stroke-linecap="round"/><path d="M50 52 V30 A16 16 0 0 0 20.1 22" fill="none" stroke="#F5F7FA" stroke-width="6.5" stroke-linecap="round"/></g></svg></div>
-            <div style="font-family:'IBM Plex Sans',sans-serif;font-size:24px;font-weight:600;color:#eef3ef">BaitWay</div>
-          </div>
-          <div style="font-size:10.5px;color:var(--ac, oklch(0.84 0.18 150));border:1px solid oklch(0.84 0.18 150 / 0.5);padding:4px 9px;border-radius:3px;white-space:nowrap">SOC PLATFORM · v1.0.1</div>
-        </div>
-        <div style="font-size:13px;color:#8fa197;line-height:1.7">SOC analyst platform that unifies two triage tasks in one dashboard — automated phishing-email analysis (headers, SPF/DKIM/DMARC, URLs, attachments, content in FR &amp; EN) and multi-source IOC lookup (VirusTotal, AbuseIPDB, URLhaus, MalwareBazaar, WHOIS) — each returning an explainable 0–100 risk score and verdict, with any extracted indicator jumping straight to a lookup. Shipped (v1.0.1) with 55 tests in CI. Built with a teammate during a VadaSoft internship; I own the phishing module.</div>
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto">
-          <div style="font-size:11px;color:#5c6b63">FastAPI · React · PostgreSQL · Docker</div>
-          <div style="font-size:12px;color:var(--ac, oklch(0.84 0.18 150))">cat case-file →</div>
-        </div>
-      </a>
-      <a href="ada.html" data-reveal="4" style="text-decoration:none;border:1px solid #1c2420;border-radius:4px;padding:30px;display:flex;flex-direction:column;gap:14px;background:#0e1411;cursor:pointer;transition:transform 0.3s cubic-bezier(.2,.7,.3,1), box-shadow 0.3s ease, border-color 0.3s, background 0.3s" style-hover="border-color:var(--ac, oklch(0.84 0.18 150));background:#101713;transform:translateY(-5px);box-shadow:0 18px 44px rgba(0,0,0,0.45)">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
-          <div style="display:flex;align-items:center;gap:12px">
-            <div style="width:36px;height:36px;border-radius:8px;overflow:hidden;border:1px solid #24312a;flex:none;background:#05090c"><img src="assets/ada/orb-hero.png" alt="A.D.A orb" style="width:100%;height:100%;object-fit:cover;display:block"></div>
-            <div style="font-family:'IBM Plex Sans',sans-serif;font-size:24px;font-weight:600;color:#eef3ef">A.D.A</div>
-          </div>
-          <div style="font-size:10.5px;color:#9db3a7;border:1px solid #24312a;padding:4px 9px;border-radius:3px;white-space:nowrap">LOCAL AI · IN DEVELOPMENT</div>
-        </div>
-        <div style="font-size:13px;color:#8fa197;line-height:1.7">A private, local, agentic voice assistant — say her name and she listens, thinks and acts. Speech-to-text, a local LLM (Ollama) and TTS run across your own devices, with a CPU fallback when the GPU laptop is away; no audio ever leaves your machines. Security-first: tools are allowlisted and every action needs your confirmation. Early build (Phase 0), named after Ada Lovelace.</div>
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto">
-          <div style="font-size:11px;color:#5c6b63">Python · Pipecat · Ollama · FastMCP · Three.js</div>
-          <div style="font-size:12px;color:var(--ac, oklch(0.84 0.18 150))">cat case-file →</div>
-        </div>
-      </a>
-      <a href="medlink.html" data-reveal="4" style="text-decoration:none;border:1px solid #1c2420;border-radius:4px;padding:30px;display:flex;flex-direction:column;gap:14px;background:#0e1411;cursor:pointer;transition:transform 0.3s cubic-bezier(.2,.7,.3,1), box-shadow 0.3s ease, border-color 0.3s, background 0.3s" style-hover="border-color:var(--ac, oklch(0.84 0.18 150));background:#101713;transform:translateY(-5px);box-shadow:0 18px 44px rgba(0,0,0,0.45)">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
-          <div style="display:flex;align-items:center;gap:12px">
-            <div style="width:36px;height:36px;border-radius:8px;background:#ffffff;display:flex;align-items:center;justify-content:center;flex:none"><svg viewBox="0 0 76 76" width="24" height="24" role="img" aria-label="MedLink logo"><path d="M31 16h14v15h15v14H45v15H31V45H16V31h15z" fill="#0e5245"/></svg></div>
-            <div style="font-family:'IBM Plex Sans',sans-serif;font-size:24px;font-weight:600;color:#eef3ef">MedLink</div>
-          </div>
-          <div style="font-size:10.5px;color:var(--ac, oklch(0.84 0.18 150));border:1px solid oklch(0.84 0.18 150 / 0.5);padding:4px 9px;border-radius:3px;white-space:nowrap">HEALTH PORTAL · v1.3.0 LIVE</div>
-        </div>
-        <div style="font-size:13px;color:#8fa197;line-height:1.7">A secure health portal for patients, practitioners and administrative staff across three clinics — a Spring Boot + Keycloak API with a React dashboard. On a team of 6, I designed and built the authentication &amp; authorization layer: a backend-for-frontend session model (no tokens ever reach the browser), an ownership guard, an append-only audit trail, an access-matrix test that fails the build on any unguarded route, and a privilege-escalation fix found via the threat model (staff held Keycloak admin rights), plus a Prometheus/Grafana monitoring stack — all behind a DevSecOps CI/CD pipeline (CodeQL, OWASP dependency-check, gitleaks, Trivy, ZAP). Now live in production (v1.3.0) at med-l.ink.</div>
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto">
-          <div style="font-size:11px;color:#5c6b63">Java · Spring Boot · Keycloak · PostgreSQL · Docker</div>
-          <div style="font-size:12px;color:var(--ac, oklch(0.84 0.18 150))">cat case-file →</div>
-        </div>
-      </a>
-      <a href="marauder.html" data-reveal="5" style="text-decoration:none;border:1px solid #1c2420;border-radius:4px;padding:30px;display:flex;flex-direction:column;gap:14px;background:#0e1411;cursor:pointer;transition:transform 0.3s cubic-bezier(.2,.7,.3,1), box-shadow 0.3s ease, border-color 0.3s, background 0.3s" style-hover="border-color:var(--ac, oklch(0.84 0.18 150));background:#101713;transform:translateY(-5px);box-shadow:0 18px 44px rgba(0,0,0,0.45)">
+      <a href="marauder.html" data-reveal="2" style="text-decoration:none;border:1px solid #1c2420;border-radius:4px;padding:30px;display:flex;flex-direction:column;gap:14px;background:#0e1411;cursor:pointer;transition:transform 0.3s cubic-bezier(.2,.7,.3,1), box-shadow 0.3s ease, border-color 0.3s, background 0.3s" style-hover="border-color:var(--ac, oklch(0.84 0.18 150));background:#101713;transform:translateY(-5px);box-shadow:0 18px 44px rgba(0,0,0,0.45)">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
           <div style="display:flex;align-items:center;gap:12px">
             <div style="width:36px;height:36px;border-radius:8px;background:#ece0c6;border:1px solid #3a342a;display:flex;align-items:center;justify-content:center;flex:none"><img src="assets/marauder/logo-glyph.svg" alt="Marauder glyph" style="width:22px;height:22px;display:block"></div>
@@ -180,7 +142,56 @@ html{scroll-behavior:smooth}
           <div style="font-size:12px;color:var(--ac, oklch(0.84 0.18 150))">cat case-file →</div>
         </div>
       </a>
-      <a href="minidc.html" data-reveal="5" style="grid-column:1 / -1;text-decoration:none;border:1px solid #1c2420;border-radius:4px;padding:30px;display:flex;flex-direction:column;gap:14px;background:#0e1411;cursor:pointer;transition:transform 0.3s cubic-bezier(.2,.7,.3,1), box-shadow 0.3s ease, border-color 0.3s, background 0.3s" style-hover="border-color:var(--ac, oklch(0.84 0.18 150));background:#101713;transform:translateY(-5px);box-shadow:0 18px 44px rgba(0,0,0,0.45)">
+    </div>
+
+    <div data-reveal="0" style="font-size:11px;color:#5c6b63;letter-spacing:0.1em;margin-top:14px">BLUE TEAM &amp; SOC</div>
+      <a href="baitway.html" data-reveal="1" style="text-decoration:none;border:1px solid #1c2420;border-radius:4px;padding:30px;display:flex;flex-direction:column;gap:14px;background:#0e1411;cursor:pointer;transition:transform 0.3s cubic-bezier(.2,.7,.3,1), box-shadow 0.3s ease, border-color 0.3s, background 0.3s" style-hover="border-color:var(--ac, oklch(0.84 0.18 150));background:#101713;transform:translateY(-5px);box-shadow:0 18px 44px rgba(0,0,0,0.45)">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+          <div style="display:flex;align-items:center;gap:12px">
+            <div style="width:36px;height:36px;border-radius:8px;background:#0b0f0d;border:1px solid #24312a;display:flex;align-items:center;justify-content:center;flex:none"><svg viewBox="0 0 64 64" width="24" height="24" role="img" aria-label="BaitWay logo"><g transform="translate(-2,-1)"><path d="M34 27 V34 A8 8 0 0 1 18 34 V52" fill="none" stroke="#F5F7FA" stroke-width="6.5" stroke-linecap="round"/><path d="M50 52 V30 A16 16 0 0 0 20.1 22" fill="none" stroke="#F5F7FA" stroke-width="6.5" stroke-linecap="round"/></g></svg></div>
+            <div style="font-family:'IBM Plex Sans',sans-serif;font-size:24px;font-weight:600;color:#eef3ef">BaitWay</div>
+          </div>
+          <div style="font-size:10.5px;color:var(--ac, oklch(0.84 0.18 150));border:1px solid oklch(0.84 0.18 150 / 0.5);padding:4px 9px;border-radius:3px;white-space:nowrap">SOC PLATFORM · v1.0.1</div>
+        </div>
+        <div style="font-size:13px;color:#8fa197;line-height:1.7">SOC analyst platform that unifies two triage tasks in one dashboard — automated phishing-email analysis (headers, SPF/DKIM/DMARC, URLs, attachments, content in FR &amp; EN) and multi-source IOC lookup (VirusTotal, AbuseIPDB, URLhaus, MalwareBazaar, WHOIS) — each returning an explainable 0–100 risk score and verdict, with any extracted indicator jumping straight to a lookup. Shipped (v1.0.1) with 55 tests in CI. Built with a teammate during a VadaSoft internship; I own the phishing module.</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto">
+          <div style="font-size:11px;color:#5c6b63">FastAPI · React · PostgreSQL · Docker</div>
+          <div style="font-size:12px;color:var(--ac, oklch(0.84 0.18 150))">cat case-file →</div>
+        </div>
+      </a>
+
+    <div data-reveal="0" style="font-size:11px;color:#5c6b63;letter-spacing:0.1em;margin-top:14px">CLOUD, DEVOPS &amp; INFRA</div>
+    <div class="grid-2" style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+      <a href="medlink.html" data-reveal="1" style="text-decoration:none;border:1px solid #1c2420;border-radius:4px;padding:30px;display:flex;flex-direction:column;gap:14px;background:#0e1411;cursor:pointer;transition:transform 0.3s cubic-bezier(.2,.7,.3,1), box-shadow 0.3s ease, border-color 0.3s, background 0.3s" style-hover="border-color:var(--ac, oklch(0.84 0.18 150));background:#101713;transform:translateY(-5px);box-shadow:0 18px 44px rgba(0,0,0,0.45)">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+          <div style="display:flex;align-items:center;gap:12px">
+            <div style="width:36px;height:36px;border-radius:8px;background:#ffffff;display:flex;align-items:center;justify-content:center;flex:none"><svg viewBox="0 0 76 76" width="24" height="24" role="img" aria-label="MedLink logo"><path d="M31 16h14v15h15v14H45v15H31V45H16V31h15z" fill="#0e5245"/></svg></div>
+            <div style="font-family:'IBM Plex Sans',sans-serif;font-size:24px;font-weight:600;color:#eef3ef">MedLink</div>
+          </div>
+          <div style="font-size:10.5px;color:var(--ac, oklch(0.84 0.18 150));border:1px solid oklch(0.84 0.18 150 / 0.5);padding:4px 9px;border-radius:3px;white-space:nowrap">HEALTH PORTAL · v1.3.0 LIVE</div>
+        </div>
+        <div style="font-size:13px;color:#8fa197;line-height:1.7">A secure health portal for patients, practitioners and administrative staff across three clinics — a Spring Boot + Keycloak API with a React dashboard. On a team of 6, I designed and built the authentication &amp; authorization layer: a backend-for-frontend session model (no tokens ever reach the browser), an ownership guard, an append-only audit trail, an access-matrix test that fails the build on any unguarded route, and a privilege-escalation fix found via the threat model (staff held Keycloak admin rights), plus a Prometheus/Grafana monitoring stack — all behind a DevSecOps CI/CD pipeline (CodeQL, OWASP dependency-check, gitleaks, Trivy, ZAP). Now live in production (v1.3.0) at med-l.ink.</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto">
+          <div style="font-size:11px;color:#5c6b63">Java · Spring Boot · Keycloak · PostgreSQL · Docker</div>
+          <div style="font-size:12px;color:var(--ac, oklch(0.84 0.18 150))">cat case-file →</div>
+        </div>
+      </a>
+      <a href="petclinic.html" data-reveal="2" style="text-decoration:none;border:1px solid #1c2420;border-radius:4px;padding:30px;display:flex;flex-direction:column;gap:14px;background:#0e1411;cursor:pointer;transition:transform 0.3s cubic-bezier(.2,.7,.3,1), box-shadow 0.3s ease, border-color 0.3s, background 0.3s" style-hover="border-color:var(--ac, oklch(0.84 0.18 150));background:#101713;transform:translateY(-5px);box-shadow:0 18px 44px rgba(0,0,0,0.45)">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+          <div style="display:flex;align-items:center;gap:12px">
+            <div style="width:36px;height:36px;border-radius:8px;background:#0e1411;border:1px solid #24312a;display:flex;align-items:center;justify-content:center;flex:none"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--ac, oklch(0.84 0.18 150))" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="pipeline"><circle cx="5" cy="6" r="2.4"/><circle cx="5" cy="18" r="2.4"/><circle cx="19" cy="12" r="2.4"/><path d="M7.4 6H14a2.5 2.5 0 0 1 2.5 2.5V10M7.4 18H14a2.5 2.5 0 0 0 2.5-2.5V14"/></svg></div>
+            <div style="font-family:'IBM Plex Sans',sans-serif;font-size:24px;font-weight:600;color:#eef3ef">Spring PetClinic · DevOps</div>
+          </div>
+          <div style="font-size:10.5px;color:var(--ac, oklch(0.84 0.18 150));border:1px solid oklch(0.84 0.18 150 / 0.5);padding:4px 9px;border-radius:3px;white-space:nowrap">DEVOPS · v4.2.0</div>
+        </div>
+        <div style="font-size:13px;color:#8fa197;line-height:1.7">A university DevOps/DevSecOps project industrializing the open-source Spring PetClinic with a secure CI/CD chain — a single 14-stage Jenkins pipeline that builds, tests, scans and ships a versioned artifact to Kubernetes, with automatic rollback. On a team of 3, I built the CI/CD backbone: Git strategy &amp; branch protection, the Jenkins pipeline-as-code, versioning &amp; releases, Nexus publishing, and the Minikube deploy with smoke tests &amp; rollback. Three releases shipped (→ v4.2.0); Sonar gate at 95.8% coverage; a real mass-assignment vuln fixed and locked by a test.</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto">
+          <div style="font-size:11px;color:#5c6b63">Jenkins · SonarQube · Nexus · Kubernetes · Trivy</div>
+          <div style="font-size:12px;color:var(--ac, oklch(0.84 0.18 150))">cat case-file →</div>
+        </div>
+      </a>
+    </div>
+      <a href="minidc.html" data-reveal="2" style="text-decoration:none;border:1px solid #1c2420;border-radius:4px;padding:30px;display:flex;flex-direction:column;gap:14px;background:#0e1411;cursor:pointer;transition:transform 0.3s cubic-bezier(.2,.7,.3,1), box-shadow 0.3s ease, border-color 0.3s, background 0.3s" style-hover="border-color:var(--ac, oklch(0.84 0.18 150));background:#101713;transform:translateY(-5px);box-shadow:0 18px 44px rgba(0,0,0,0.45)">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
           <div style="display:flex;align-items:center;gap:12px">
             <div style="width:36px;height:36px;border-radius:8px;background:#0e1411;border:1px solid #24312a;display:flex;align-items:center;justify-content:center;flex:none;font-size:20px">🏢</div>
@@ -194,7 +205,22 @@ html{scroll-behavior:smooth}
           <div style="font-size:12px;color:var(--ac, oklch(0.84 0.18 150))">cat case-file →</div>
         </div>
       </a>
-    </div>
+
+    <div data-reveal="0" style="font-size:11px;color:#5c6b63;letter-spacing:0.1em;margin-top:14px">R&amp;D · EXPERIMENTS</div>
+      <a href="ada.html" data-reveal="1" style="text-decoration:none;border:1px solid #1c2420;border-radius:4px;padding:30px;display:flex;flex-direction:column;gap:14px;background:#0e1411;cursor:pointer;transition:transform 0.3s cubic-bezier(.2,.7,.3,1), box-shadow 0.3s ease, border-color 0.3s, background 0.3s" style-hover="border-color:var(--ac, oklch(0.84 0.18 150));background:#101713;transform:translateY(-5px);box-shadow:0 18px 44px rgba(0,0,0,0.45)">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+          <div style="display:flex;align-items:center;gap:12px">
+            <div style="width:36px;height:36px;border-radius:8px;overflow:hidden;border:1px solid #24312a;flex:none;background:#05090c"><img src="assets/ada/orb-hero.png" alt="A.D.A orb" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+            <div style="font-family:'IBM Plex Sans',sans-serif;font-size:24px;font-weight:600;color:#eef3ef">A.D.A</div>
+          </div>
+          <div style="font-size:10.5px;color:#9db3a7;border:1px solid #24312a;padding:4px 9px;border-radius:3px;white-space:nowrap">LOCAL AI · IN DEVELOPMENT</div>
+        </div>
+        <div style="font-size:13px;color:#8fa197;line-height:1.7">A private, local, agentic voice assistant — say her name and she listens, thinks and acts. Speech-to-text, a local LLM (Ollama) and TTS run across your own devices, with a CPU fallback when the GPU laptop is away; no audio ever leaves your machines. Security-first: tools are allowlisted and every action needs your confirmation. Early build (Phase 0), named after Ada Lovelace.</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto">
+          <div style="font-size:11px;color:#5c6b63">Python · Pipecat · Ollama · FastMCP · Three.js</div>
+          <div style="font-size:12px;color:var(--ac, oklch(0.84 0.18 150))">cat case-file →</div>
+        </div>
+      </a>
   </div>
 
   <!-- CERTS -->
