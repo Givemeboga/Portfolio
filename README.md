@@ -45,6 +45,12 @@ A secure health portal for patients, practitioners and administrative staff acro
 `Java` `Spring Boot` `Keycloak` `PostgreSQL` `Docker` `AWS EC2` `Prometheus · Grafana` `GitHub Actions`
 [🌐 Live](https://med-l.ink) · [📄 Case file](https://givemeboga.github.io/Portfolio/medlink.html) · [💻 API](https://github.com/assali-mohamed-ali/api-MedLink) · [🖥️ Dashboard](https://github.com/assali-mohamed-ali/medlink-dashboard)
 
+### 🔧 Spring PetClinic · DevOps — team of 3 · v4.2.0
+A university DevOps/DevSecOps project industrializing the open-source Spring PetClinic with a secure CI/CD chain — a single **14-stage Jenkins pipeline** that builds, tests, scans and ships a versioned artifact to Kubernetes, with automatic rollback. On a team of 3, I built the CI/CD backbone: Git strategy & branch protection, the Jenkins pipeline-as-code, versioning & releases, Nexus artifact publishing, and the Minikube deploy (smoke tests + rollback). Three releases shipped (→ v4.2.0), SonarQube gate at 95.8% coverage, and a real mass-assignment vulnerability fixed and locked by a test.
+
+`Jenkins` `SonarQube` `Nexus` `Docker` `Kubernetes · Minikube` `Trivy` `Prometheus · Grafana`
+[📄 Case file](https://givemeboga.github.io/Portfolio/petclinic.html) · [💻 Repo](https://github.com/Givemeboga/spring-petclinic)
+
 ### 🏢 mini-dc-lab — RAM+ Data Center · 50/50 tests
 A complete data center emulated with containers on one laptop (WSL2 + Docker + Containerlab, no GNS3 VM). 36 containers across 3 buildings: dual ISPs with FRR edge routers, redundant Arista cEOS cores (VRRP, LACP, MSTP, OSPF), an nftables firewall pair with Suricata IDS, a TrueNAS iSCSI SAN, MariaDB HA and a Zabbix NOC — every failover path measured (ISP ≈0.2 s, DB ≈0.6 s) and 50/50 automated checks passing.
 

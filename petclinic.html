@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0b0f0d}
+.paw-layer{position:absolute;inset:0;opacity:0.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='156' height='156' viewBox='0 0 156 156'%3E%3Cg fill='%237fe8b0'%3E%3Cg transform='translate(24 22) rotate(-16)'%3E%3Cellipse cx='16' cy='23' rx='8' ry='6.4'/%3E%3Ccircle cx='5.5' cy='12' r='3.2'/%3E%3Ccircle cx='12' cy='5.6' r='3.2'/%3E%3Ccircle cx='20' cy='5.6' r='3.2'/%3E%3Ccircle cx='26.5' cy='12' r='3.2'/%3E%3C/g%3E%3Cg transform='translate(98 96) rotate(15)'%3E%3Cellipse cx='16' cy='23' rx='8' ry='6.4'/%3E%3Ccircle cx='5.5' cy='12' r='3.2'/%3E%3Ccircle cx='12' cy='5.6' r='3.2'/%3E%3Ccircle cx='20' cy='5.6' r='3.2'/%3E%3Ccircle cx='26.5' cy='12' r='3.2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");background-size:156px 156px;-webkit-mask-image:radial-gradient(ellipse 110% 90% at 50% 20%,#000 45%,transparent 92%);mask-image:radial-gradient(ellipse 110% 90% at 50% 20%,#000 45%,transparent 92%)}
+html{scroll-behavior:smooth}
+::selection{background:oklch(0.84 0.18 150 / 0.3)}
+@keyframes drift1{0%{transform:translate(0,0) scale(1)}50%{transform:translate(8vw,6vh) scale(1.15)}100%{transform:translate(0,0) scale(1)}}
+@keyframes drift2{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-7vw,-5vh) scale(1.2)}100%{transform:translate(0,0) scale(1)}}
+@media (prefers-reduced-motion: reduce){*{animation-duration:0.001ms !important;animation-iteration-count:1 !important}}
+@media (max-width: 700px){
+  .nav-bar{padding:12px 16px !important}
+  .nav-bar div{font-size:11px !important}
+  .container{padding:0 20px !important}
+  .case-title{font-size:34px !important}
+  .stats-row{flex-wrap:wrap !important}
+  .stats-row > div{flex:1 1 45% !important}
+  .grid-2{grid-template-columns:1fr !important}
+  .grid-3{grid-template-columns:1fr !important}
+  .exp-row{grid-template-columns:1fr !important;gap:6px !important}
+  .flow-row{flex-direction:column !important;align-items:stretch !important}
+  .flow-row .flow-arrow{transform:rotate(90deg) !important}
+  .footer-bar{flex-direction:column !important;align-items:flex-start !important;gap:12px !important;padding:32px 20px 56px !important}
+}
+</style>
+</helmet>
+
+<div style="font-family:'IBM Plex Mono',monospace;color:#c9d4cd;background:#0b0f0d;min-height:100vh" data-screen-label="Spring PetClinic DevOps case file">
+
+<div style="position:fixed;inset:0;pointer-events:none;z-index:50;background:repeating-linear-gradient(0deg,rgba(0,0,0,0.14),rgba(0,0,0,0.14) 1px,transparent 1px,transparent 3px);mix-blend-mode:multiply"></div>
+
+<!-- AMBIENT BACKGROUND -->
+<div style="position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden">
+  <div style="position:absolute;inset:0;opacity:0.5;background-image:linear-gradient(rgba(60,90,75,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(60,90,75,0.05) 1px,transparent 1px);background-size:52px 52px;-webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000,transparent 75%);mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000,transparent 75%)"></div>
+  <div class="paw-layer"></div>
+  <div style="position:absolute;top:-18%;left:8%;width:46vw;height:46vw;border-radius:50%;background:radial-gradient(circle,oklch(0.84 0.18 150),transparent 62%);opacity:0.05;filter:blur(46px);animation:drift1 26s ease-in-out infinite"></div>
+  <div style="position:absolute;bottom:-16%;right:6%;width:40vw;height:40vw;border-radius:50%;background:radial-gradient(circle,oklch(0.84 0.18 150),transparent 62%);opacity:0.04;filter:blur(52px);animation:drift2 32s ease-in-out infinite"></div>
+</div>
+
+<!-- NAV -->
+<div class="nav-bar" style="position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:16px 48px;border-bottom:1px solid #1c2420;background:rgba(11,15,13,0.92);backdrop-filter:blur(8px)">
+  <div style="font-size:14px;font-weight:600;color:oklch(0.84 0.18 150)">gl1tch@portfolio:~/projects/petclinic$</div>
+  <a href="index.html" style="font-size:12.5px;color:#7c8a82;text-decoration:none" style-hover="color:oklch(0.84 0.18 150)">← cd ~</a>
+</div>
+
+<div class="container" style="position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:0 48px">
+
+  <!-- HERO -->
+  <div style="padding:80px 0 56px;display:flex;flex-direction:column;gap:20px">
+    <div style="font-size:13px;color:oklch(0.84 0.18 150)">// cat case-file.md</div>
+    <figure style="margin:0;border:1px solid #1c2420;border-radius:10px;overflow:hidden;display:block;line-height:0;box-shadow:0 10px 36px rgba(0,0,0,0.45)">
+      <img src="assets/petclinic/hero.svg" alt="Spring PetClinic · DevOps — a secure CI/CD pipeline with Jenkins, Kubernetes, SonarQube, Nexus and Trivy" style="width:100%;height:auto;display:block">
+    </figure>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:2px">
+      <div style="font-size:11px;color:#9db3a7;border:1px solid #24312a;padding:5px 11px;border-radius:3px;font-weight:600;white-space:nowrap">SECURE CI/CD PIPELINE · TEAM OF 3</div>
+    </div>
+    <div style="font-size:15px;color:#8fa197;line-height:1.7;max-width:780px">A university DevOps / DevSecOps project: take the open-source Spring PetClinic (Java 17, Spring Boot 4.2, Maven) <em>unchanged</em> and industrialize it — so every code change runs through quality and security gates automatically, then a versioned artifact is published and deployed to a local Kubernetes cluster, in a controlled and reversible way. On a team of three I built the CI/CD backbone: the Git strategy and branch protection, the Jenkins pipeline-as-code, versioning and releases, Nexus artifact publishing, and the Kubernetes deployment with smoke tests and automatic rollback.</div>
+    <div style="display:flex;gap:32px;font-size:12px;color:#5c6b63;flex-wrap:wrap;margin-top:4px">
+      <div><span style="color:#7c8a82">role:</span> CI/CD &amp; release engineering</div>
+      <div><span style="color:#7c8a82">team:</span> 3 · 23 PRs</div>
+      <div><span style="color:#7c8a82">context:</span> ESPRIM · DevOps fil rouge</div>
+      <div><span style="color:#7c8a82">version:</span> v4.2.0 · commit edd9894</div>
+      <a href="https://github.com/Givemeboga/spring-petclinic" target="_blank" style="color:oklch(0.84 0.18 150);text-decoration:none">spring-petclinic ↗</a>
+    </div>
+    <div class="stats-row" style="display:flex;gap:16px;margin-top:16px">
+      <div style="flex:1;border:1px solid #1c2420;border-radius:4px;padding:18px 22px;background:#0e1411"><div style="font-family:'IBM Plex Sans',sans-serif;font-size:26px;font-weight:700;color:#eef3ef">14</div><div style="font-size:11px;color:#5c6b63;margin-top:4px">stages in one Jenkins pipeline</div></div>
+      <div style="flex:1;border:1px solid #1c2420;border-radius:4px;padding:18px 22px;background:#0e1411"><div style="font-family:'IBM Plex Sans',sans-serif;font-size:26px;font-weight:700;color:#eef3ef">3</div><div style="font-size:11px;color:#5c6b63;margin-top:4px">versioned releases → v4.2.0</div></div>
+      <div style="flex:1;border:1px solid #1c2420;border-radius:4px;padding:18px 22px;background:#0e1411"><div style="font-family:'IBM Plex Sans',sans-serif;font-size:26px;font-weight:700;color:#eef3ef">108</div><div style="font-size:11px;color:#5c6b63;margin-top:4px">tests · 95.8% coverage</div></div>
+      <div style="flex:1;border:1px solid #1c2420;border-radius:4px;padding:18px 22px;background:#0e1411"><div style="font-family:'IBM Plex Sans',sans-serif;font-size:26px;font-weight:700;color:oklch(0.84 0.18 150)">5/5</div><div style="font-size:11px;color:#5c6b63;margin-top:4px">smoke tests · auto-rollback</div></div>
+    </div>
+  </div>
+
+  <!-- SCOPE -->
+  <div style="padding:56px 0;border-top:1px solid #1c2420;display:flex;flex-direction:column;gap:24px">
+    <div style="font-size:13px;color:oklch(0.84 0.18 150)">// scope --what-it-does</div>
+    <div style="font-size:13px;color:#8fa197;line-height:1.8;max-width:780px">The brief: don't rewrite the app — wrap it in a pipeline. A push should build and test it, judge its quality and scan it for vulnerabilities, publish a versioned artifact, then deploy it to Kubernetes and prove it works — stopping at the first failed check and rolling back if a deploy goes wrong.</div>
+    <div class="grid-3" style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px">
+      <div style="border:1px solid #1c2420;border-radius:4px;padding:22px;background:#0e1411"><div style="font-size:13px;color:#eef3ef;font-weight:600;margin-bottom:6px">Build &amp; test</div><div style="font-size:12px;color:#8fa197;line-height:1.6">Compile, 98 unit tests and 10 integration tests on a real MySQL (Testcontainers), coverage measured per level.</div></div>
+      <div style="border:1px solid #1c2420;border-radius:4px;padding:22px;background:#0e1411"><div style="font-size:13px;color:#eef3ef;font-weight:600;margin-bottom:6px">Judge &amp; scan</div><div style="font-size:12px;color:#8fa197;line-height:1.6">A blocking SonarQube Quality Gate, OWASP Dependency-Check on libraries and Trivy on the image — a HIGH/CRITICAL finding stops the line.</div></div>
+      <div style="border:1px solid #1c2420;border-radius:4px;padding:22px;background:#0e1411"><div style="font-size:13px;color:#eef3ef;font-weight:600;margin-bottom:6px">Ship &amp; roll back</div><div style="font-size:12px;color:#8fa197;line-height:1.6">Publish the jar and image to Nexus, deploy to Minikube, run smoke tests — and roll back automatically if anything fails.</div></div>
+    </div>
+  </div>
+
+  <!-- MY ROLE -->
+  <div style="padding:56px 0;border-top:1px solid #1c2420;display:flex;flex-direction:column;gap:24px">
+    <div style="font-size:13px;color:oklch(0.84 0.18 150)">// my-role --ci-cd-backbone</div>
+    <div style="font-size:13px;color:#8fa197;line-height:1.8;max-width:780px">On a three-person team (my teammates owned the test suite &amp; monitoring, and SonarQube &amp; the security scanners), I owned the spine that ties it together — from a push on a protected branch to a running, reversible deployment.</div>
+    <div style="display:flex;flex-direction:column;gap:0;margin-top:4px">
+      <div class="exp-row" style="display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid #1c2420"><div style="font-size:12.5px;color:#eef3ef;font-weight:600">Git strategy &amp; triggers</div><div style="font-size:12.5px;color:#8fa197;line-height:1.6">Protected <span style="color:#9db3a7">main</span> with required reviews and conventional commits. GitHub fires a webhook on every push, PR and tag; because Jenkins runs with no public address, a <span style="color:#9db3a7">smee.io</span> channel relays it and the HMAC signature is verified, so a forged request can't start a build. Branch indexing is the fallback if a webhook is ever lost.</div></div>
+      <div class="exp-row" style="display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid #1c2420"><div style="font-size:12.5px;color:#eef3ef;font-weight:600">Jenkins pipeline-as-code</div><div style="font-size:12.5px;color:#8fa197;line-height:1.6">One declarative <span style="color:#9db3a7">Jenkinsfile</span> of 14 stages, with the whole toolchain and the job defined as code (JCasC). Credentials are masked and the temporary Docker config is wiped on exit, so a password never lands on disk or in a log.</div></div>
+      <div class="exp-row" style="display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid #1c2420"><div style="font-size:12.5px;color:#eef3ef;font-weight:600">Versioning &amp; releases</div><div style="font-size:12.5px;color:#8fa197;line-height:1.6">Every build is stamped <span style="color:#9db3a7">&lt;version&gt;-&lt;build&gt;-&lt;sha&gt;</span>; on a <span style="color:#9db3a7">vX.Y.Z</span> tag the POM is set to the release version and published. The same value flows into the jar manifest, <span style="color:#9db3a7">/actuator/info</span>, the image tag and the Kubernetes change-cause — one traceable identity end to end. Shipped v4.0.0 → v4.2.0.</div></div>
+      <div class="exp-row" style="display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid #1c2420"><div style="font-size:12.5px;color:#eef3ef;font-weight:600">Nexus artifacts</div><div style="font-size:12.5px;color:#8fa197;line-height:1.6">The jar goes to <span style="color:#9db3a7">maven-releases</span> / <span style="color:#9db3a7">maven-snapshots</span> and the image to the Nexus Docker registry. A release version that already exists is refused — published releases are immutable.</div></div>
+      <div class="exp-row" style="display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0"><div style="font-size:12.5px;color:#eef3ef;font-weight:600">Kubernetes deploy &amp; rollback</div><div style="font-size:12.5px;color:#8fa197;line-height:1.6">Minikube manifests for the app, MySQL and its config/secrets. The deploy is guarded by a 5-minute timeout and five curl smoke tests — health, database reachable, owner search, vets, and the <em>deployed commit</em> — and any failure rolls the Deployment back to its previous revision automatically.</div></div>
+    </div>
+  </div>
+
+  <!-- PIPELINE -->
+  <div style="padding:56px 0;border-top:1px solid #1c2420;display:flex;flex-direction:column;gap:24px">
+    <div style="font-size:13px;color:oklch(0.84 0.18 150)">// pipeline --14-stages</div>
+    <div style="font-size:13px;color:#8fa197;line-height:1.8;max-width:780px">One declarative pipeline runs all 14 stages in order. A failed gate stops the line — nothing after it is packaged, published or deployed. Publishing and deployment only run on <span style="color:#9db3a7">main</span> and on tags.</div>
+    <figure style="margin:0;border:1px solid #1c2420;border-radius:8px;overflow:hidden;background:#0e1411" style-hover="border-color:#2c3a32">
+      <img src="assets/petclinic/pipeline-green.png" alt="Jenkins stage view for tag v4.2.0 — all 14 stages green, 108 tests passed" loading="lazy" style="width:100%;height:auto;display:block;border-bottom:1px solid #1c2420">
+      <figcaption style="font-size:12px;color:#8fa197;line-height:1.6;padding:13px 16px"><span style="color:#eef3ef;font-weight:600">Tag v4.2.0 — all 14 stages green</span>, full run ~3 min 47 s, 108 tests passed: build, unit &amp; integration tests, SonarQube + Quality Gate, Dependency-Check, package, publish to Nexus, Docker build, Trivy scan, push, deploy and smoke tests.</figcaption>
+    </figure>
+    <figure style="margin:0;border:1px solid #1c2420;border-radius:8px;overflow:hidden;background:#0e1411" style-hover="border-color:#2c3a32">
+      <img src="assets/petclinic/pipeline-blocked.png" alt="Jenkins stage view for demo/failing-test — unit tests fail and every later stage is blocked" loading="lazy" style="width:100%;height:auto;display:block;border-bottom:1px solid #1c2420">
+      <figcaption style="font-size:12px;color:#8fa197;line-height:1.6;padding:13px 16px"><span style="color:#eef3ef;font-weight:600">The gate working.</span> A deliberately failing test on <span style="color:#9db3a7">demo/failing-test</span> stops the build at <em>Unit tests</em>; every later stage is blocked and nothing is published or deployed. The same mechanism blocked real builds — a failed Quality Gate, a CVSS 9.8 dependency and even a plain <span style="color:#9db3a7">http://</span> link in the docs.</figcaption>
+    </figure>
+  </div>
+
+  <!-- EVIDENCE -->
+  <div style="padding:56px 0;border-top:1px solid #1c2420;display:flex;flex-direction:column;gap:24px">
+    <div style="font-size:13px;color:oklch(0.84 0.18 150)">// evidence --the-chain</div>
+    <div style="font-size:13px;color:#8fa197;line-height:1.8;max-width:780px">What the pipeline leaves behind — captured straight from the running tools. Artifacts and releases are mine; the quality gate and the monitoring were built with my teammates.</div>
+    <div class="grid-2" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start">
+      <figure style="margin:0;border:1px solid #1c2420;border-radius:8px;overflow:hidden;background:#0e1411" style-hover="border-color:#2c3a32">
+        <img src="assets/petclinic/nexus-releases.png" alt="Sonatype Nexus maven-releases showing spring-petclinic 4.0.0, 4.1.0 and 4.2.0" loading="lazy" style="width:100%;height:auto;display:block;border-bottom:1px solid #1c2420">
+        <figcaption style="font-size:12px;color:#8fa197;line-height:1.6;padding:13px 16px"><span style="color:#eef3ef;font-weight:600">Nexus · maven-releases</span> — three immutable releases (4.0.0 → 4.2.0) published by the pipeline.</figcaption>
+      </figure>
+      <figure style="margin:0;border:1px solid #1c2420;border-radius:8px;overflow:hidden;background:#0e1411" style-hover="border-color:#2c3a32">
+        <img src="assets/petclinic/sonar.png" alt="SonarQube project overview — Quality Gate passed, 95.8% coverage" loading="lazy" style="width:100%;height:auto;display:block;border-bottom:1px solid #1c2420">
+        <figcaption style="font-size:12px;color:#8fa197;line-height:1.6;padding:13px 16px"><span style="color:#eef3ef;font-weight:600">SonarQube Quality Gate · passed</span> — 95.8% coverage, security rating A; it blocks regressions before a merge <span style="color:#5c6b63">(team)</span>.</figcaption>
+      </figure>
+      <figure style="margin:0;border:1px solid #1c2420;border-radius:8px;overflow:hidden;background:#0e1411" style-hover="border-color:#2c3a32">
+        <img src="assets/petclinic/grafana.png" alt="Grafana dashboard — availability, throughput, p95 latency, JVM memory and database connections" loading="lazy" style="width:100%;height:auto;display:block;border-bottom:1px solid #1c2420">
+        <figcaption style="font-size:12px;color:#8fa197;line-height:1.6;padding:13px 16px"><span style="color:#eef3ef;font-weight:600">Grafana</span> — availability, request rate, 5xx, p95 latency, JVM memory and the DB pool, from Prometheus <span style="color:#5c6b63">(team)</span>.</figcaption>
+      </figure>
+      <figure style="margin:0;border:1px solid #1c2420;border-radius:8px;overflow:hidden;background:#0e1411" style-hover="border-color:#2c3a32">
+        <img src="assets/petclinic/prometheus-alert.png" alt="Prometheus alert in firing state during an induced outage" loading="lazy" style="width:100%;height:auto;display:block;border-bottom:1px solid #1c2420">
+        <figcaption style="font-size:12px;color:#8fa197;line-height:1.6;padding:13px 16px"><span style="color:#eef3ef;font-weight:600">Prometheus · alert firing</span> — one of three tested rules, triggered by an induced outage <span style="color:#5c6b63">(team)</span>.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- GATES -->
+  <div style="padding:56px 0;border-top:1px solid #1c2420;display:flex;flex-direction:column;gap:24px">
+    <div style="font-size:13px;color:oklch(0.84 0.18 150)">// gates --blocking</div>
+    <div class="grid-2" style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+      <div style="border:1px solid #1c2420;border-radius:4px;padding:20px;background:#0e1411"><div style="font-size:13px;color:#eef3ef;font-weight:600;margin-bottom:6px">Quality Gate</div><div style="font-size:12px;color:#8fa197;line-height:1.6">Coverage ≥ 60% overall / ≥ 80% on new code, 0 new issues, duplication ≤ 3%, reliability &amp; security rating A — a fail aborts the pipeline.</div></div>
+      <div style="border:1px solid #1c2420;border-radius:4px;padding:20px;background:#0e1411"><div style="font-size:13px;color:#eef3ef;font-weight:600;margin-bottom:6px">Dependency &amp; image scans</div><div style="font-size:12px;color:#8fa197;line-height:1.6">OWASP Dependency-Check blocks at CVSS ≥ 7; Trivy blocks any HIGH/CRITICAL in the image. Exceptions only via a dated, approved suppression entry.</div></div>
+      <div style="border:1px solid #1c2420;border-radius:4px;padding:20px;background:#0e1411"><div style="font-size:13px;color:#eef3ef;font-weight:600;margin-bottom:6px">Hardened delivery</div><div style="font-size:12px;color:#8fa197;line-height:1.6">A non-root hardened image, published by immutable digest; no secret in the repo or the logs — checked, not assumed.</div></div>
+      <div style="border:1px solid #1c2420;border-radius:4px;padding:20px;background:#0e1411"><div style="font-size:13px;color:#eef3ef;font-weight:600;margin-bottom:6px">Proven recovery</div><div style="font-size:12px;color:#8fa197;line-height:1.6">A real mass-assignment flaw (forms bound straight to JPA entities) reproduced, then fixed and locked by a test; and a database restore tested after a total data loss.</div></div>
+    </div>
+  </div>
+
+  <!-- STACK -->
+  <div style="padding:56px 0;border-top:1px solid #1c2420;display:flex;flex-direction:column;gap:24px">
+    <div style="font-size:13px;color:oklch(0.84 0.18 150)">// stack --list</div>
+    <div class="grid-2" style="display:grid;grid-template-columns:1fr 1fr;gap:32px 48px">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div style="font-size:11px;color:#5c6b63;letter-spacing:0.1em">CI / CD</div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Jenkins</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Pipeline-as-code (JCasC)</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">smee.io webhook</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Nexus</span>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div style="font-size:11px;color:#5c6b63;letter-spacing:0.1em">BUILD &amp; APP</div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Java 17</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Spring Boot 4.2</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Maven</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Docker</span>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div style="font-size:11px;color:#5c6b63;letter-spacing:0.1em">DEPLOY</div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Kubernetes</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Minikube</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">MySQL</span>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div style="font-size:11px;color:#5c6b63;letter-spacing:0.1em">QUALITY &amp; SECURITY</div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">SonarQube</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">OWASP Dependency-Check</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Trivy</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Testcontainers</span>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div style="font-size:11px;color:#5c6b63;letter-spacing:0.1em">OBSERVABILITY</div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Prometheus</span>
+          <span style="font-size:12px;padding:6px 12px;background:#131a16;border-radius:3px;color:#9db3a7">Grafana</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER NAV -->
+  <div class="footer-bar" style="padding:48px 0 72px;border-top:1px solid #1c2420;display:flex;justify-content:space-between;align-items:center">
+    <a href="index.html" style="font-size:13px;color:#7c8a82;text-decoration:none" style-hover="color:oklch(0.84 0.18 150)">← cd ~</a>
+    <a href="marauder.html" style="font-size:13px;font-weight:600;color:#0b0f0d;background:oklch(0.84 0.18 150);padding:13px 24px;border-radius:3px;text-decoration:none" style-hover="opacity:0.85">next: Marauder →</a>
+  </div>
+
+</div>
+</div>
+
+</x-dc>
+</body>
+</html>
