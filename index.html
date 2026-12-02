@@ -30,10 +30,11 @@ html{scroll-behavior:smooth}
   .hero-portrait > div:last-child{width:240px !important;height:300px !important}
   .grid-2{grid-template-columns:1fr !important}
   .grid-3{grid-template-columns:1fr !important}
-  .grid-2 > a > div:first-child{flex-wrap:wrap !important}
-  .grid-2 > a > div:first-child > div:last-child{white-space:normal !important}
+  #projects a[href$=".html"] > div:first-child{flex-wrap:wrap !important;gap:10px !important}
+  #projects a[href$=".html"] > div:first-child > div:last-child{white-space:normal !important}
   .exp-row{grid-template-columns:1fr !important;gap:6px !important}
   .exp-row > div:last-child{text-align:left !important}
+  .cert-arrow{display:none !important}
   .footer-bar{flex-direction:column !important;align-items:flex-start !important;gap:12px !important;padding:20px !important}
 }
 </style>
@@ -228,9 +229,9 @@ html{scroll-behavior:smooth}
     <div data-reveal="0" style="font-size:13px;color:var(--ac, oklch(0.84 0.18 150))">// certs --path</div>
     <div data-reveal="1" style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
       <div style="padding:16px 26px;border:1px solid var(--ac, oklch(0.84 0.18 150));border-radius:4px;color:var(--ac, oklch(0.84 0.18 150));font-size:15px;font-weight:600;animation:pulseGlow 3.2s ease-in-out infinite">eJPT<div style="font-size:10.5px;color:#7c8a82;font-weight:400;margin-top:5px">in progress</div></div>
-      <div style="color:#3a473f">──▶</div>
+      <div class="cert-arrow" style="color:#3a473f">──▶</div>
       <div style="padding:16px 26px;border:1px dashed #24312a;border-radius:4px;color:#7c8a82;font-size:15px;font-weight:600">PNPT<div style="font-size:10.5px;color:#5c6b63;font-weight:400;margin-top:5px">next</div></div>
-      <div style="color:#3a473f">──▶</div>
+      <div class="cert-arrow" style="color:#3a473f">──▶</div>
       <div style="padding:16px 26px;border:1px dashed #24312a;border-radius:4px;color:#7c8a82;font-size:15px;font-weight:600">OSCP<div style="font-size:10.5px;color:#5c6b63;font-weight:400;margin-top:5px">target</div></div>
       <div style="font-size:12.5px;color:#5c6b63;margin-left:8px;max-width:300px;line-height:1.6">Hands-on training via HTB Academy — Penetration Tester job-role path.</div>
     </div>
